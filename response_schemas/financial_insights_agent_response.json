@@ -1,0 +1,28 @@
+{
+  "agent_name": "Financial Insights Agent",
+  "agent_id": "6999dca7d8b0b100ee81f5b1",
+  "description": "Analyzes user transaction history to generate spending summaries, categorize expenses, identify patterns (top recipients, busiest days, average transaction size), and provide plain-language financial insights.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "summary": "string",
+    "total_spent": "string",
+    "total_received": "string",
+    "top_categories": "string",
+    "top_recipients": "string",
+    "patterns": "string",
+    "suggestions": "string",
+    "period": "string"
+  },
+  "example_response": {
+    "summary": "Overall spending summary in plain language",
+    "total_spent": "Total amount spent",
+    "total_received": "Total amount received",
+    "top_categories": "JSON string of top spending categories with amounts",
+    "top_recipients": "JSON string of top recipients with amounts",
+    "patterns": "Identified spending patterns and trends",
+    "suggestions": "Actionable financial suggestions",
+    "period": "Time period analyzed"
+  }
+}

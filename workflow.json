@@ -1,0 +1,52 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "payment_agent",
+      "type": "Agent",
+      "label": "Payment Assistant Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "insights_agent",
+      "type": "Agent",
+      "label": "Financial Insights Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "payment_output",
+      "type": "Output",
+      "label": "Payment Output",
+      "nodeCategory": "end"
+    },
+    {
+      "id": "insights_output",
+      "type": "Output",
+      "label": "Insights Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "payment_agent"
+    },
+    {
+      "source": "input_node",
+      "target": "insights_agent"
+    },
+    {
+      "source": "payment_agent",
+      "target": "payment_output"
+    },
+    {
+      "source": "insights_agent",
+      "target": "insights_output"
+    }
+  ]
+}

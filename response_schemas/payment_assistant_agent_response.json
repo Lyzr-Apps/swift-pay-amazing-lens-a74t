@@ -1,0 +1,26 @@
+{
+  "agent_name": "Payment Assistant Agent",
+  "agent_id": "6999dca66be0a645ebe7f82e",
+  "description": "Parses natural language payment commands - extracts recipient, amount, currency, and memo. Confirms transaction details with user before they finalize. Handles ambiguous inputs by asking clarifying questions.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "action": "string",
+    "recipient": "string",
+    "amount": "number",
+    "currency": "string",
+    "note": "string",
+    "status": "string",
+    "message": "string"
+  },
+  "example_response": {
+    "action": "send or request",
+    "recipient": "Name of the recipient",
+    "amount": 0,
+    "currency": "Currency code like USD",
+    "note": "Payment note or memo",
+    "status": "parsed, clarification_needed, or error",
+    "message": "Human readable confirmation or clarification question"
+  }
+}

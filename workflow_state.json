@@ -1,0 +1,38 @@
+{
+  "agents": [
+    {
+      "agent_id": "6999dca66be0a645ebe7f82e",
+      "name": "Payment Assistant Agent",
+      "node_id": "payment_agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "description": "Parses natural language payment commands - extracts recipient, amount, currency, and memo. Confirms transaction details with user before they finalize. Handles ambiguous inputs by asking clarifying questions.",
+      "capabilities": {
+        "voice": false,
+        "image_output": false,
+        "file_output": false
+      },
+      "response_schema_file": "response_schemas/payment_assistant_agent_response.json"
+    },
+    {
+      "agent_id": "6999dca7d8b0b100ee81f5b1",
+      "name": "Financial Insights Agent",
+      "node_id": "insights_agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.5,
+      "top_p": 0.95,
+      "description": "Analyzes user transaction history to generate spending summaries, categorize expenses, identify patterns (top recipients, busiest days, average transaction size), and provide plain-language financial insights.",
+      "capabilities": {
+        "voice": false,
+        "image_output": false,
+        "file_output": false
+      },
+      "response_schema_file": "response_schemas/financial_insights_agent_response.json"
+    }
+  ],
+  "workflow_file": "workflow.json",
+  "created_at": "2026-02-21"
+}
